@@ -13,6 +13,7 @@ export const LANGS = [
   { code: "pl", name: "Polski", locale: "pl-PL" },
   { code: "tr", name: "Türkçe", locale: "tr-TR" },
   { code: "ru", name: "Русский", locale: "ru-RU" },
+  { code: "uk", name: "Українська", locale: "uk-UA" },
   { code: "ja", name: "日本語", locale: "ja-JP" },
   { code: "zh", name: "简体中文", locale: "zh-CN" },
 ] as const;
